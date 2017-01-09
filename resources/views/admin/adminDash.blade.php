@@ -7,6 +7,8 @@
             <div class="panel panel-default">
                 <div class="panel-heading">Admin Dashboard</div>
 
+                <a href="partner/requests">Partner Requests</a>
+
                 <div class="panel-body">
                     You are logged in!
                 </div>
