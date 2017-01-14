@@ -5,7 +5,7 @@
     <form action="/{{$currenthotel->id}}/photos" method="POST" class="dropzone">
   {{ csrf_field()}}
     </form>
-    <a href="/home">skip</a>
+    <a href="/home" class="btn btn-primary">Next</a>
 @endsection
 @section('scripts')
   <script src="https://cdnjs.cloudflare.com/ajax/libs/dropzone/4.3.0/dropzone.js"></script>
