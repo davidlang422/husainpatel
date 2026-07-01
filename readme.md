@@ -1,40 +1,77 @@
-<p align="center"><img src="https://laravel.com/assets/img/components/logo-laravel.svg"></p>
+# husainpatel - U1456168
+Hotel Website.
 
-<p align="center">
-<a href="https://travis-ci.org/laravel/framework"><img src="https://travis-ci.org/laravel/framework.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://poser.pugx.org/laravel/framework/d/total.svg" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://poser.pugx.org/laravel/framework/v/stable.svg" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://poser.pugx.org/laravel/framework/license.svg" alt="License"></a>
-</p>
+# Tech Stack
 
-## About Laravel
+### Backend
+- Laravel (PHP)
+- RESTful APIs
+- Laravel Authentication & Authorization
+- Eloquent ORM
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable, creative experience to be truly fulfilling. Laravel attempts to take the pain out of development by easing common tasks used in the majority of web projects, such as:
+### Frontend
+- Vue.js
+- HTML5
+- CSS3
+- JavaScript
+- Bootstrap
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+### Database
+- MySQL
 
-Laravel is accessible, yet powerful, providing tools needed for large, robust applications. A superb combination of simplicity, elegance, and innovation give you tools you need to build any application with which you are tasked.
+# Features
 
-## Learning Laravel
+1. Login.
+2. Register.
+3. View Hotels.
+4. Add Review to Hotel.
+5. Edit the Review.
+6. Delete the Review.
+7. View all Reviews about a specific Hotel.
+8. View Rooms Provided by a Hotel and the Rooms Details.
+9. Ability to Edit a Room.
+10. Ability to Delete a Room.
+11. Authorization.
 
-Laravel has the most extensive and thorough documentation and video tutorial library of any modern web application framework. The [Laravel documentation](https://laravel.com/docs) is thorough, complete, and makes it a breeze to get started learning the framework.
+# Authorization Features
 
-If you're not in the mood to read, [Laracasts](https://laracasts.com) contains over 900 video tutorials on a range of topics including Laravel, modern PHP, unit testing, JavaScript, and more. Boost the skill level of yourself and your entire team by digging into our comprehensive video library.
+Roles: Each user has a **Role**, with the default role being **User**, who can access the user dashboard.
 
-## Contributing
+- Users can click the **Become a Partner** button to submit a partner application.
+- Admins can review partner applications and either reject them or approve them.
+- Once approved, the user is upgraded to a **Partner** account and gains access to the partner dashboard.
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](http://laravel.com/docs/contributions).
+# Rooms
 
-## Security Vulnerabilities
+Each hotel offers multiple room options with different:
 
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell at taylor@laravel.com. All security vulnerabilities will be promptly addressed.
+- Maximum occupancy
+- Number of beds
+- Room views
+- Pricing
 
-## License
+Partners can:
 
-The Laravel framework is open-sourced software licensed under the [MIT license](http://opensource.org/licenses/MIT).
+- Add Hotels
+- Edit Hotels
+- Delete Hotels
+- Add Rooms
+- Edit Rooms
+- Delete Rooms
+- Upload Hotel Photos
+- Delete Hotel Photos
+
+# Hotel Booking Features
+
+1. Admin can view and remove partners.
+2. Users can search by **Check-in** and **Check-out** dates to determine room availability.
+3. Users can select a room and view a booking confirmation page.
+4. Users can confirm a reservation, which books the room for the selected dates.
+
+# Other Features
+
+1. Advanced Search.
+2. Hotel Recommendations.
+3. View Booking History.
+4. Users can only leave reviews for bookings made within the past 3 months.
+5. Partner Dashboard with booking and hotel statistics graphs.
